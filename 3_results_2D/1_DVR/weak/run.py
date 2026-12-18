@@ -54,7 +54,7 @@ params = {
 
 
 def main():
-    torch.set_num_threads(1)
+    # torch.set_num_threads(1)
     solver = compute.exact_tdse_solver_multistate(params)
     solver.solve()
 

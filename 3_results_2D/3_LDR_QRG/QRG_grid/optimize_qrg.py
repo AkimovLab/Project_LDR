@@ -29,7 +29,7 @@ def P(r):
 
 
 def main():
-    torch.set_num_threads(1)
+    # torch.set_num_threads(1)
     for model, counts in COUNTS.items():
         for npoints in counts:
             torch.manual_seed(SEED)

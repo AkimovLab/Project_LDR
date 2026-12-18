@@ -84,7 +84,7 @@ def run(momentum):
     print(f'Saved {run_params["prefix"]}.pt', flush=True)
 
 def main():
-    torch.set_num_threads(1)
+    # torch.set_num_threads(1)
     for momentum in MOMENTA:
         run(momentum)
 

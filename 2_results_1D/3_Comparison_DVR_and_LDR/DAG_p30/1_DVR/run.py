@@ -58,7 +58,7 @@ params = {
 }
 
 def main():
-    torch.set_num_threads(1)
+    # torch.set_num_threads(1)
     with (ROOT / 'run.log').open('w') as log:
         with redirect_stdout(log), redirect_stderr(log):
             solver = compute.exact_tdse_solver_multistate(params)
