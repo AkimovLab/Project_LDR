@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Quantum Dynamics With Local Diabatic Representation Using Distributed Gaussian Bases: data and scripts"
+message: "If you use this data, please cite it using the metadata from this file."
+type: dataset
+authors:
+  - family-names: Daeho
+    given-names: Han
+    email: daehohan@unist.ac.kr 
+    affiliation: InnoCORE AI-CRED Institute, Korea Advanced Institute of Science and Technology (KAIST)
+    orcid: 0000-0003-2853-6571
+  - family-names: Akimov
+    given-names: Alexey V.
+    email: alexeyak@buffalo.edu
+    affiliation: University at Buffalo, State University of New York
+    orcid: 0000-0002-7815-3731
+repository-code: https://github.com/AkimovLab/Project_LDR
+repository: https://github.com/AkimovLab/Project_LDR
+abstract: "We present an exact quantum dynamics method for modeling correlated electron-nuclear dynamics of multiple electronic 
+  states using the local diabatic representation (LDR) and distributed Gaussian bases (DGBs), dubbed DGB-LDR. The DGB-LDR approach 
+  enables efficient calculations in multidimensional models by leveraging non-regular nuclear basis grids and resolves the singularity 
+  problem in nonadiabatic dynamics associated with conical intersections of electronic energy surfaces. Our formulation extends the 
+  LDR formalism to enable usage of general nonorthogonal electron-nuclear basis. Using several scattering and the Ferretti-Lami-Villani 
+  conical intersection models, the LDR dynamics is demonstrated to reproduce the Stückelberg oscillation and nodal features due to the 
+Berry phase. We find that the use of quasi-regular or thermally-sampled grids can help substantially reduce the number of Gaussian basis 
+functions required to achieve the accuracy comparable to that of regular grids. We also find that all tested approximations for matrix 
+element evaluation in the LDR basis yield comparable results for the models tested."
+keywords:
+  - nonadiabatic dynamics
+  - quantum dynamics
+  - local diabatic representation
+  - wave packet propagation
+license: CC0-1.0
+version: 1.0.0
